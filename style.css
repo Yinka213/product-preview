@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(30, 38%, 92%);
+    font-family: "Montserrat", sans-serif;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    width: 45%;
+    display: flex;
+}
+.minicard{
+    width: 100%;
+}
+.product_image{
+    height: 25rem;
+    width: 100%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+.mobile_image{
+    display: none;
+}
+.textcard{
+    background-color: hsl(0, 0%, 100%);
+    width: 100%;
+    height: 25rem; 
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.textrate{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1.5rem;
+}
+p{
+    color: hsl(228, 12%, 48%);
+}
+.head_paragraph{
+    font-size: 0.8rem;
+    letter-spacing: 0.5rem;
+}
+.head_content{
+    font-family: "Fraunces", serif;
+    width: 75%;
+}
+.body_paragraph{
+    font-size: 0.89rem;
+    width: 90%;
+    line-height: 1.5;
+}
+.amount{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.amount_big{
+    font-size: 2rem;
+    font-family: 'Open Sans', sans-serif;
+    color: hsl(158, 36%, 37%);
+}
+.amount_small{
+    font-size: 0.89rem;
+    text-decoration: line-through;
+}
+button{
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    border: none;
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 5px;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(158, 42%, 18%);
+}
+button:focus{
+    background-color: hsl(158, 42%, 18%);
+}
+
+
+@media (max-width: 768px){
+    .card{
+        flex-direction: column;
+        width: 80%;
+    }
+    .product_image{
+        display: none;
+    }
+    .mobile_image{
+        width: 100%;
+        display: block;
+        height: 20rem;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+    .textcard{
+        height: 20.5rem;
+        border-top-right-radius: 0;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+    .textrate{
+        gap: 0.5rem;
+    }
+    .head_paragraph{
+        font-size: 0.7rem;
+        padding: 0.15rem 0;
+    }
+    .head_content{
+        width: 100%;
+    }
+    .body_paragraph{
+        width: 95%;
+        font-size: 0.865rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1200px){
+    .head_content{
+        width: 100%;
+    }
+    .body_paragraph{
+        width: 100%;
+        font-size: 0.8rem;
+    }
+}
